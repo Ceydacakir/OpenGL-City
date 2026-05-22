@@ -1,0 +1,6 @@
+PyOpenGL
+PyOpenGL_accelerate
+pygame-ce
+numpy
+Pillow
+PyGLM
